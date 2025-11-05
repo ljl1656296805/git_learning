@@ -1,0 +1,6 @@
+<launch>
+  <!-- 你的发布器需要发布 /track_box 和 /gps/odom -->
+  <node pkg="object_tracking" type="obj_track_node" name="obj_track" output="screen">
+    <!-- 这里可加参数，如高度、阈值等（代码里目前写死）。 -->
+  </node>
+</launch>
